@@ -26,7 +26,7 @@
 
 ## Data Structures and Libraries
 Basic Types:
-> 1. Integers, Floats
+> 1. Integers and Floats
 > 2. Characters and Strings
 > 3. Booleans
 
