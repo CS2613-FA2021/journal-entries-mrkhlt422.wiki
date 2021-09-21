@@ -1,8 +1,17 @@
-# Week 1 Entry
+# Contents:
 
-I already had a good understanding of python so I was able to finish the code for the first question assignment by the end of class on the first lab day.
-I had to look up a few things like syntax and the basic functions since I hadn't used the language in a while, but other than that I was fine.
+* Syntax and Semantics
+* Supported Paradigms
+* Data Structures and Libraries
+* Under-the-hood
 
-One thing I hadn't used before was pytest, so I did have to do some research on that, most of being done on the [pytest docs](https://docs.pytest.org/en/6.2.x/).
+## Syntax and Semantics
+* Tab spacing to separate scopes rather than curly braces in Java
+* No line ending characters
+* Colons at the end of a line to define a new scope, for example:
+* > if statements
+* > while and for loops
+* > method declarations (def)
 
-By the end of the second class I was able to get the unit tests for the Dog classes finished, as well as the function tests and the first test case for the Kennel file.
+
+## Supported Paradigms
