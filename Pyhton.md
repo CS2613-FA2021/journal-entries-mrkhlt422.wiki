@@ -1,9 +1,9 @@
 # Contents:
 
-* [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-mrkhlt422/wiki/Pyhton/_edit#syntax-and-semantics)
-* Supported Paradigms
-* Data Structures and Libraries
-* Under-the-hood
+* [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-mrkhlt422/wiki/Pyhton#syntax-and-semantics)
+* [Supported Paradigms](https://github.com/CS2613-FA2021/journal-entries-mrkhlt422/wiki/Pyhton#supported-paradigms)
+* [Data Structures and Libraries](https://github.com/CS2613-FA2021/journal-entries-mrkhlt422/wiki/Pyhton#data-structures-and-libraries)
+* [Under-the-hood](https://github.com/CS2613-FA2021/journal-entries-mrkhlt422/wiki/Pyhton#under-the-hood)
 
 
 ## Syntax and Semantics
@@ -34,3 +34,6 @@ Data Storage:
 > 1. Lists
 > 2. Tuples
 > 3. Dictionaries
+
+## Under the Hood
+* Interpreted rather than compiled
