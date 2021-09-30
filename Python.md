@@ -46,10 +46,12 @@ Data Storage:
 > > * Can use negative indexing, a[-2] is the second last element of a
 > > * Can hold any type regardless of current contents
 > 2. Tuples
+> > * Similar to a list in that it holds an ordered collection of elements
+> > * Immutable, can not be altered after it is created
 > > * Can be deconstructed, for example a, b = (10, 20) will set a = 10 and b = 20
 > > * Is what is actually returned when multiple values are returned
 > > * No set size
-> > * Can hold any type regardless of current contents
+> > * Can hold any type of object or variable
 > 3. Dictionaries
 > > * Contains key-value pairs, dictionary[key] will give the value corresponding to the key
 > > * Throws an error if the key is not in the dictionary
