@@ -19,21 +19,41 @@
 
 ## Supported Paradigms
 * Object-Oriented
+> * You _can_ do object-oriented programming in python, but it doesn't feel right when you do.
 * Procedural
+> * Python seems much more suited to procedural programming than object-oriented programming.
 * Functional
-
+> * Lamdas or anonymous functions make it possible to use Python as a functional language as well.
 
 
 ## Data Structures and Libraries
 Basic Types:
 > 1. Integers and Floats
+> > * There are no doubles in python since floats use double precision.
+> > * Basic operators include +, -, *, /, %, ** (power, 2**3 = 8) and // (floor division, 10//4 = 2)
 > 2. Characters and Strings
+> > * Characters are treated as a string of length 1 in python
+> > * Concatenation can be done using +
+> > * String slicing acts the same as list slicing (see below)
+> > * Can use negative indexing, a[-1] is the last element of a
 > 3. Booleans
 
 Data Storage:
 > 1. Lists
+> > * Concatenation can be done using +
+> > * No set size
+> > * Lists can be sliced, for example if a = [1, 2, 3, 4, 5], then a[1:3] = [2, 3]
+> > * Can use negative indexing, a[-2] is the second last element of a
+> > * Can hold any type regardless of current contents
 > 2. Tuples
+> > * Can be deconstructed, for example a, b = (10, 20) will set a = 10 and b = 20
+> > * Is what is actually returned when multiple values are returned
+> > * No set size
+> > * Can hold any type regardless of current contents
 > 3. Dictionaries
+> > * Contains key-value pairs, dictionary[key] will give the value corresponding to the key
+> > * Throws an error if the key is not in the dictionary
 
 ## Under the Hood
 * Interpreted rather than compiled
+> * This means that larger programs can take longer to run when compared to languages like C and Java
