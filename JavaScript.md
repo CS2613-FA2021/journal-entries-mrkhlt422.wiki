@@ -4,8 +4,8 @@
 * [Supported Paradigms](https://github.com/CS2613-FA2021/journal-entries-mrkhlt422/wiki/JavaScript#supported-paradigms)
 * [Data Structures and Libraries](https://github.com/CS2613-FA2021/journal-entries-mrkhlt422/wiki/JavaScript#data-structures-and-libraries)
 * [Under-the-hood](https://github.com/CS2613-FA2021/journal-entries-mrkhlt422/wiki/JavaScript#under-the-hood)
+* [My Thoughts](https://github.com/CS2613-FA2021/journal-entries-mrkhlt422/wiki/JavaScript#my-thoughts)
 * [References](https://github.com/CS2613-FA2021/journal-entries-mrkhlt422/wiki/JavaScript#references)
-* [My Thoughts]((https://github.com/CS2613-FA2021/journal-entries-mrkhlt422/wiki/JavaScript#my-thoughts))
 
 ##  Syntax and Semantics
 1. Dynamic Types
@@ -16,6 +16,8 @@
 > Functions are defined using the "function" keyword, and like Python, they have no specific return type: `function foo(bar) {...}`
 4. Variable Declaration
 > Variables are similar to Python in that when they are declared they do not have a specific type. This makes smaller tasks or projects faster to write, but it makes overloading functions impossible since there are no argument types to differentiate between two or more functions.
+5. Comparisons
+> There are two main ways to compare to pieces of data in JavaScript, by using == and ===. == will convert the two into the same type and then compare them, while === will compare their types and value. From what I have seen, === is generally the better option since it really makes sure the two are the same.
 
 ## Supported Paradigms
 1. Object-Oriented
@@ -23,7 +25,11 @@
 super(a, b, c)}` The only time you can overload a function is when you are overloading an abstract function that you inherit from another class.
 2. Functional Programming
 > lambda expressions allow you to use javascript as a functional language.
-> `[1,2,3,4].filter(value => value % 2 === 0);` The parameter passed into filter is an anonymous function, or lambda, that checks if a value is divisible by 2. This would return the array [2, 4]
+```
+[1,2,3,4].filter(value => value % 2 === 0);
+```
+> The parameter passed into filter is an anonymous function, or lambda, that checks if a value is divisible by 2. This would return the array [2, 4]
+
 3. Imperative and Declarative
 > Functions can be passed along as arguments, so JavaScript can be programmed in a declarative or imperative way. If you want to iterate over a list, you can use a standard for loop, or use the map function:
 ```javascript
@@ -72,5 +78,6 @@ newList = list.map(doSomething);
 I personally did not like this language. It felt like a bad combination of Java and Python. By this I mean it felt like I was writing a python program, but I needed to do just as much writing as a Java program. It lacked the specificity that Java provides, and the short programs that Python provides. It is probably good for web development, but for "back-end" development like what we were doing this was not it. Everything seemed to be over-complicated for no apparent reason. For example, why do you need to install a library to do standard user input through the command line? One good thing about this language is JSON. I really like how anything can be represented using lists, maps, and basic data types. 
 
 ## References
-> https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
-> https://eloquentjavascript.net/
+1. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
+2. https://eloquentjavascript.net/
+3. https://stackoverflow.com/questions/1784664/what-is-the-difference-between-declarative-and-imperative-paradigm-in-programmin
